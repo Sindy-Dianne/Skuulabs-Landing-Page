@@ -1,5 +1,5 @@
 {
-  "name": "skuulabs-landing-page",
+"name": "skuulabs-landing-page",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -18,6 +18,10 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.3.1",
-    "tailwindcss": "^4"
+    "tailwindcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
   }
 }
